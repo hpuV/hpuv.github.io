@@ -7,6 +7,7 @@ import eComerceWebProjectImg from '../assets/images/eComerceWebsite.png';
 import resExpProjectImg from '../assets/images/ResidentialExperience.png';
 import colonImageReportImg from '../assets/images/ColonImageClassify.png';
 import companyAcqReportImg from '../assets/images/CompanyAcquisition.png';
+import auPostgrad3DImg from '../assets/images/AUPostgradAccommodation3D.png';
 import pollinatorProjectPresentationPdf from '../assets/files/AutoDetectFlowerImagesPresentation.pdf';
 import bachelorCapstoneReportPdf from '../assets/files/BachelorCapstoneReport.pdf';
 import resExpProjectPdf from '../assets/files/ResidentialExperiencePresentation.pdf';
@@ -97,6 +98,17 @@ export default function Projects() {
       tags: ['Full-stack', 'MEAN Stack', 'Docker', 'RESTful API', 'MVC Architecture', 'Authentication'],
       presentation: OldPhoneWebAppPresentationPdf,
     },
+    {
+      title: 'AU Postgrad Accommodation in 3D',
+      description: (
+        <>
+          Turned an <span className="font-semibold text-accent-text">iPhone LiDAR scan</span> of my University of Sydney postgrad accommodation into a <span className="font-semibold text-accent-text">live, walkable 3D website</span>. It has <span className="font-semibold text-accent-text">nearly 100 interactive objects</span>, a custom data-conversion pipeline, and automated deployment. By directing an <span className="font-semibold text-accent-text">AI coding agent</span>, took the <span className="font-semibold text-accent-text">1.3 GB raw scan</span> to a lightweight, privacy-safe site in <span className="font-semibold text-accent-text">about one working day</span>, work estimated would take 6+ weeks of full-time solo development. Extending <a href="https://github.com/wesbos/3d-model-anything" target="_blank" rel="noreferrer" className="underline underline-offset-2 hover:opacity-80">Wes Bos's open-source 3D Model Anything</a>.
+        </>
+      ),
+      image: auPostgrad3DImg,
+      tags: ['AI-Agent Development', 'LiDAR', 'TypeScript', 'Three.js', 'WebGL', 'Side Project'],
+      demo: 'https://hpuv.github.io/au-postgrad-accommodation',
+    },
   ];
 
   return (
@@ -170,6 +182,17 @@ export default function Projects() {
                       >
                         <Video className="w-4 h-4" />
                         Live Demo
+                      </a>
+                    )}
+                    {project.demo && (
+                      <a
+                        href={project.demo}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="flex items-center gap-2 text-sm font-medium text-orange-700 dark:text-orange-400 hover:opacity-80 transition-colors"
+                      >
+                        <ExternalLink className="w-4 h-4" />
+                        Website
                       </a>
                     )}
                   </div>
